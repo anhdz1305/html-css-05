@@ -96,6 +96,11 @@
             href="https://unpkg.com/aos@2.3.1/dist/aos.css"
             rel="stylesheet"
         />
+        <!-- hover -->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/hover.css/2.3.1/css/hover-min.css"
+        />
     </head>
     <body>
         <header class="header">
@@ -124,7 +129,7 @@
                 </div>
             </div>
         </header>
-        <main>
+        <main style="height: 5000px">
             <div class="hero">
                 <div class="container">
                     <div class="hero-container">
@@ -153,7 +158,7 @@
                                         placeholder="Your email address"
                                         class="hero__form-input"
                                     />
-                                    <button type="submit" class="hero__btn btn">
+                                    <button type="submit" class="btn hero__btn">
                                         Get Started
                                     </button>
                                 </form>
@@ -394,11 +399,10 @@
                                     class="transfer-deposite__img--main"
                                     data-aos="zoom-in-right"
                                 />
-                                <img
-                                    src="./asset/img/transfer-background.svg"
-                                    alt="Send Money"
-                                    class="transfer-deposite__img--background"
-                                />
+                                <div class="transfer-deposite__img--background">
+                                    <span class="transfer-deposite__background">
+                                    </span>
+                                </div>
                                 <div class="payment">
                                     <p class="payment__desc">
                                         Choose payment method:
@@ -496,6 +500,97 @@
                                 <button class="btn card-feature__btn">
                                     Get Started
                                 </button>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+            <div class="testimonial">
+                <div class="container">
+                    <section class="testimonia__section">
+                        <div class="testimonial__content">
+                            <div class="testimonial__header">
+                                <p class="testimonial__subtitle main__subtitle">
+                                    Our Testimonial
+                                </p>
+                                <h2 class="testimonial__title main__title">
+                                    What Clients Says
+                                </h2>
+                                <p class="testimonial__desc">
+                                    Read what clients says about us and about
+                                    our online banking services that may inspire
+                                    you
+                                </p>
+                            </div>
+
+                            <div class="testimonial__grid">
+                                <div class="testimonial__item">
+                                    <div class="testimonial__bubble">
+                                        <p class="testimonial__text">
+                                            Fantastic platform for online
+                                            banking. The best online banking
+                                            platform I have used. Payments,
+                                            loans, and money transfers have
+                                            never been so much easier before. I
+                                            am very much happy about this great
+                                            online bank.
+                                        </p>
+                                    </div>
+                                    <div class="testimonial__item--info">
+                                        <div
+                                            class="testimonial__item--avatar testimonial__item--background-01"
+                                        >
+                                            <img
+                                                src="./asset/img/avt-1.png"
+                                                alt="Alastair Cook"
+                                                class="testimonial__item--img testimonial__item--img-01"
+                                            />
+                                        </div>
+                                        <p class="testimonial__item--name">
+                                            Alastair Cook
+                                        </p>
+                                        <p class="testimonial__item--title">
+                                            Businessmen
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="testimonial__item">
+                                    <div class="testimonial__bubble">
+                                        <p class="testimonial__text">
+                                            Fantastic platform for online
+                                            banking. The best online banking
+                                            platform I have used. Payments,
+                                            loans, and money transfers have
+                                            never been so much easier before. I
+                                            am very much happy about this great
+                                            online bank.
+                                        </p>
+                                    </div>
+                                    <div class="testimonial__item--info">
+                                        <div
+                                            class="testimonial__item--avatar testimonial__item--background-02"
+                                        >
+                                            <img
+                                                src="./asset/img/avt-2.png"
+                                                alt="Alastair Foaks"
+                                                class="testimonial__item--img testimonial__item--img-02"
+                                            />
+                                        </div>
+                                        <p class="testimonial__item--name">
+                                            Alastair Foaks
+                                        </p>
+                                        <p class="testimonial__item--title">
+                                            Businessmen
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="pagination-dots">
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
                             </div>
                         </div>
                     </section>
