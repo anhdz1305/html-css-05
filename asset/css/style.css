@@ -33,7 +33,9 @@ a {
     font-size: 1.6rem;
     font-weight: 600;
 }
-
+.btn:active {
+    transform: scale(0.95);
+}
 .main__subtitle {
     position: relative;
     margin-left: 30px;
@@ -451,7 +453,7 @@ a {
     height: 220px;
     bottom: 158px;
     left: 0;
-    transform: skewY(-5deg);
+    transform: skewY(-15deg);
     border-radius: 8px 8px 0 0; /* Điều chỉnh để phù hợp */
 }
 .transfer-deposite__img--main {
@@ -631,6 +633,203 @@ a {
     font-size: 1.8rem;
     line-height: 3rem; /* 166.667% */
 }
+.dots {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 38px;
+}
+.dot {
+    content: "";
+    display: inline-block;
+    width: 22px;
+    height: 6px;
+    border-radius: 1px;
+    border: 1px solid #9b9fab;
+}
+.dot__active {
+    border: none;
+    background: #7264d6;
+}
+.blog {
+    margin-top: 160px;
+}
+.blog__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.blog__header--content {
+    margin-left: 0;
+}
+.blog__desc {
+    margin-top: 18px;
+    width: 435px;
+    color: #696d76;
+    line-height: 2.8rem; /* 175% */
+}
+.blog__grid {
+    margin-top: 70px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    row-gap: 30px;
+    gap: 30px;
+}
+.blog__item {
+    padding: 28px;
+    display: flex;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 20px 50px 0 rgba(0, 0, 0, 0.07);
+}
+.blog__btn {
+    min-width: 123px;
+    background: #212832;
+}
+.blog__image {
+    width: 160px;
+    height: 160px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+.blog__item--content {
+    margin-left: 22px;
+}
+.blog__item--date {
+    margin-top: 10px;
+    color: #696d76;
+    font-size: 1.4rem;
+    font-weight: 400;
+}
+.blog__item--title {
+    margin-top: 15px;
+    color: #212832;
+    font-family: "Open Sans";
+    font-size: 1.8rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 3rem; /* 166.667% */
+}
+.read-more-link {
+    display: block;
+    margin-top: 25px;
+    color: #696d76;
+}
+.read-more-link:hover {
+    color: var(--primery-color);
+}
+.download-app {
+    margin-top: 160px;
+}
+.app__container {
+    position: relative;
+    padding: 100px 360px;
+    border-radius: 24px;
+    background: var(--primery-color);
+}
+.app__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.app__subtitle {
+    position: relative;
+    margin-left: 30px;
+    margin-top: 0;
+    color: #fff;
+}
+.app__subtitle::before {
+    left: -30px;
+    top: 8px;
+    position: absolute;
+    content: "";
+    display: inline-block;
+    width: 18px;
+    height: 2px;
+    background: #fff;
+}
+.app__title {
+    color: #fff;
+}
+.app__desc {
+    margin-top: 18px;
+    color: #fff;
+    text-align: center;
+    line-height: 2.8rem; /* 175% */
+}
+.app__button--list {
+    margin-top: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+.app__button {
+    border-radius: 6px;
+    background: #fff;
+    color: var(--primery-color);
+    fill: rgb(155, 153, 153);
+    padding: 18px 31px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+}
+.app__logo--text {
+    display: block;
+    margin-left: 0.3em;
+    transition: all 0.3s ease-in-out;
+}
+
+.app__logo {
+    display: block;
+    transform-origin: center center;
+    transition: transform 0.3s ease-in-out;
+}
+
+.app__button:hover .app__logo-wrapper {
+    transform: scale(1.25);
+    transition: 0.5s linear;
+}
+
+.app__button:hover .app__logo {
+    transform: translateX(42px) scale(1.2);
+}
+
+.app__button:hover .app__logo--text {
+    opacity: 0;
+    transition: 0.5s linear;
+}
+.app__button:active {
+    transform: scale(0.95);
+}
+.app__button:hover .app__logo--apple {
+    transform: translateX(37px) scale(1.2);
+}
+.star {
+    position: absolute;
+    opacity: 0.4;
+    animation: spin-2 2s ease-in-out infinite;
+}
+.star-1 {
+    top: 49px;
+    left: 112px;
+}
+.star-2 {
+    top: 49px;
+    right: 112px;
+}
+.star-3 {
+    bottom: 49px;
+    left: 166px;
+}
+.star-4 {
+    bottom: 49px;
+    right: 166px;
+}
 @keyframes float {
     0% {
         transform: translateY(0);
@@ -653,5 +852,13 @@ a {
     }
     50% {
         transform: rotate(-20deg);
+    }
+}
+@keyframes spin-2 {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
     }
 }
