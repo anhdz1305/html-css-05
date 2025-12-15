@@ -36,6 +36,30 @@ a {
 .btn:hover {
     opacity: 0.6;
 }
+
+.main__subtitle {
+    position: relative;
+    margin-left: 30px;
+    margin-top: 55px;
+    color: #696d77;
+}
+.main__subtitle::before {
+    left: -30px;
+    top: 8px;
+    position: absolute;
+    content: "";
+    display: inline-block;
+    width: 18px;
+    height: 2px;
+    background: #696d77;
+}
+
+.main__title {
+    margin-top: 12px;
+    color: #212832;
+    font-size: 4rem;
+    font-weight: 700;
+}
 /* header */
 .header {
     padding-top: 24px;
@@ -106,22 +130,7 @@ a {
     grid-template-columns: repeat(2, 1fr);
     column-gap: 160px;
 }
-.hero__subtitle {
-    position: relative;
-    margin-left: 30px;
-    margin-top: 55px;
-    color: #696d77;
-}
-.hero__subtitle::before {
-    left: -30px;
-    top: 8px;
-    position: absolute;
-    content: "";
-    display: inline-block;
-    width: 18px;
-    height: 2px;
-    background: #696d77;
-}
+
 .hero__title {
     margin-top: 12px;
     color: #212832;
@@ -274,7 +283,7 @@ a {
 .hiw-img__main {
     position: absolute;
     left: 7px;
-    bottom: 0;
+    bottom: 3px;
     z-index: 2;
 }
 .hiw-img__icon {
@@ -308,6 +317,7 @@ a {
     font-weight: 600;
 }
 .hiw-img__congrats--subtitle {
+    margin-top: 5px;
     color: #696d76;
     font-family: Inter;
     font-size: 1.2rem;
@@ -318,12 +328,6 @@ a {
     margin-top: 29px;
 }
 
-.hiw__title {
-    margin-top: 12px;
-    color: #212832;
-    font-size: 4rem;
-    font-weight: 700;
-}
 .hiw__step-list {
     margin-top: 40px;
 }
@@ -341,7 +345,159 @@ a {
     color: #696d76;
     line-height: 2.8rem; /* 175% */
 }
+.card-feature__container {
+    margin-top: 160px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 130px;
+}
+.card-feature__desc {
+    margin-top: 20px;
+    color: #696d76;
+    font-family: "Open Sans";
+    font-size: 1.8rem;
+    line-height: 3rem; /* 166.667% */
+}
+.card-feature__list {
+    margin-top: 10px;
+}
+.card-feature__item {
+    margin-top: 18px;
+    margin-left: 24px;
+    position: relative;
+    color: #212832;
+    font-family: "Open Sans";
+    font-size: 1.8rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 3rem;
+}
+.card-feature__item::before {
+    position: absolute;
+    left: -24px;
+    bottom: 8px;
+    content: "";
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--primery-color);
+}
+.card-feature__btn {
+    margin-top: 38px;
+    background: #212832;
+}
+.card-feature__img--wrapper {
+    margin-top: 85px;
+    position: relative;
+}
+.card-feature__img--send {
+    position: absolute;
+    left: 294px;
+    bottom: 374px;
 
+    padding: 23px 13px;
+    width: 276px;
+    height: 86px;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 14px 38px 0 rgba(0, 0, 0, 0.07);
+    object-fit: contain;
+    animation: float 2s ease-in-out infinite;
+}
+.card-feature__img--income {
+    position: absolute;
+    left: 450px;
+    bottom: 37px;
+    animation: float-2 2s ease-in-out infinite;
+}
+.transfer-deposite__container {
+    margin-top: 160px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 230px;
+}
+.transfer-deposite__img--wrapper {
+    position: relative;
+    z-index: 1;
+}
+.transfer-deposite__img--background {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: -1;
+}
+.transfer-deposite__img--main {
+    bottom: 0;
+    margin-left: 29px;
+    z-index: 1;
+}
+.payment {
+}
+.transfer-deposite__content {
+    margin-top: 20px;
+}
+
+.payment__desc {
+    color: #212832;
+    font-family: "Open Sans";
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+.payment {
+    position: absolute;
+    bottom: 57px;
+    left: 263px;
+    display: inline-block;
+    padding: 28px;
+    background: #fff;
+    border-radius: 8px;
+    filter: drop-shadow(0 44px 48px rgba(0, 0, 0, 0.1));
+}
+.payment__list {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 18px;
+}
+.payment__item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 63px;
+    height: 48px;
+    border-radius: 4px;
+    background: #f2f2fa;
+    transition: background 0.5s ease;
+}
+.payment__item:hover {
+    background: #ccc;
+}
+.payment__item-plus {
+    background: #f9ea63;
+    transition: background 0.5s ease;
+}
+.plus {
+    display: block;
+    transition: transform 0.5s ease-out;
+    color: #212832;
+}
+.payment__item-plus:hover .plus {
+    color: #fff;
+    transform: rotate(360deg);
+}
+
+.payment__item-plus:hover {
+    background: var(--primery-color);
+}
+.payment-icon {
+    position: absolute;
+    bottom: 222px;
+    left: 480px;
+    transform: rotate(20deg);
+    animation: spin 2s ease-in-out infinite;
+}
 @keyframes float {
     0% {
         transform: translateY(0);
